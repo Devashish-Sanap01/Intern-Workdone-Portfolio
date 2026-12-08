@@ -13,7 +13,8 @@ A collection of my practical work, coding exercises and development projects.
 - Home Page
 - Services Page
 - Contact Us Page
-Replaced with 👇👇👇👇👇👇👇
+
+**Replaced with 👇👇👇👇👇👇👇
 
 **One-Page HTML Website**
 - Home Page
