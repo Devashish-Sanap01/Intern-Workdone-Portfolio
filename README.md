@@ -18,8 +18,6 @@ A collection of my practical work, coding exercises and development projects.
 
 **One-Page HTML Website**
 - Home Page
-- Services Page
-- Contact Us Page
 
 ## Progress
 Documenting my learning and development journey through practical projects.
